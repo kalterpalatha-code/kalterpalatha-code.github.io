@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kalterpalatha-code.github.io/sitemap.xml
