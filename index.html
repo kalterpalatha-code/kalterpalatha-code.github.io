@@ -14,6 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="keywords" content="Srilakshmi Kalterpa, Product Manager, Implementation Manager, Product Owner, Business Analyst, SaaS implementation, ERP implementation, Hyderabad, Dubai onsite, Agile, Scrum, Jira, MySQL, data modeling, ER diagram, GenAI, Claude, MCP">
 <meta name="author" content="Srilakshmi Kalterpa">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://kalterpalatha-code.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
@@ -27,27 +28,17 @@
 "sameAs":["https://www.linkedin.com/in/kalterpa-sri-lakshmi-a78a96233/"]}
 </script>
 <style>
-:root{
+:root{color-scheme:light;
   --bg:#faf7f2; --card:#ffffff; --ink:#1c1917; --muted:#57534e; --line:#e7e0d5;
   --accent:#0f766e; --accent-ink:#0b5a54; --accent-soft:#d9efec; --warm:#b45309; --warm-soft:#fdeed8;
-  --radius:16px; --alt:#f3eee5; --navbg:rgba(250,247,242,.92); --chipb:#b6e0db;
+  --radius:16px; --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --alt:#f3eee5; --navbg:rgba(250,247,242,.92); --chipb:#b6e0db;
 }
-:root[data-theme="dark"]{
-  --bg:#12100e; --card:#1c1917; --ink:#f5f5f4; --muted:#b8b2ab; --line:#33302c;
-  --accent:#2dd4bf; --accent-ink:#5eead4; --accent-soft:#12302d; --warm:#fb923c; --warm-soft:#3a2312;
-  --alt:#171412; --navbg:rgba(18,16,14,.92); --chipb:#1d4a45;
-}
-:root[data-theme="dark"] .btn.primary,:root[data-theme="dark"] .step.on,:root[data-theme="dark"] .path span:last-child{color:#042f2e}
-:root[data-theme="dark"] .mono{color:#042f2e}
-:root[data-theme="dark"] .step.on small{color:#042f2e}
-:root[data-theme="dark"] .contact-box{background:#1c1917;border:1px solid var(--line)}
-.theme-btn{background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer;color:var(--ink);margin-left:8px}
 .nav-r{display:flex;align-items:center}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent-ink)}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight:700}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;font-weight:700}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
@@ -56,7 +47,7 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight
 header.nav{position:sticky;top:0;z-index:50;background:var(--navbg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
-.mono{width:36px;height:36px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:15px}
+.mono{width:36px;height:36px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:15px}
 .nav ul{display:flex;gap:4px;list-style:none}
 .nav ul a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:500}
 .nav ul a:hover,.nav ul a.on{background:var(--accent-soft);color:var(--accent-ink)}
@@ -81,7 +72,7 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--navbg);backdrop-fil
 .btn.ghost:hover{background:var(--accent-soft)}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
-.stat b{display:block;font-family:Georgia,serif;font-size:38px;line-height:1;color:var(--accent-ink)}
+.stat b{display:block;font-family:var(--serif);font-size:38px;line-height:1;color:var(--accent-ink)}
 .stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.4}
 .stat:nth-child(2) b,.stat:nth-child(3) b{color:var(--warm)}
 
@@ -181,7 +172,7 @@ section{padding:64px 0}
 /* education */
 .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .edu{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.edu b{font-family:Georgia,serif;font-size:34px;color:var(--accent-ink);display:block;line-height:1}
+.edu b{font-family:var(--serif);font-size:34px;color:var(--accent-ink);display:block;line-height:1}
 .edu h3{font-size:18px;margin:12px 0 2px}
 .edu p{color:var(--muted);font-size:14.5px}
 
@@ -201,6 +192,32 @@ section{padding:64px 0}
 .copy:hover{background:#57534e}
 footer{padding:32px 0;color:var(--muted);font-size:14px;text-align:center}
 
+
+/* ---- polish ---- */
+body{background:var(--bg) radial-gradient(1200px 500px at 85% -5%,#e3f3f0 0,transparent 60%) no-repeat}
+.hero{position:relative}
+.hero h1{background:linear-gradient(90deg,var(--ink) 55%,var(--accent-ink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--warm));z-index:100}
+.hero-side{display:grid;gap:14px}
+.flagship{display:block;text-decoration:none;color:#fff;border-radius:var(--radius);padding:24px 24px 22px;background:linear-gradient(135deg,#0b5a54 0,#0f766e 55%,#14998d 100%);box-shadow:0 14px 30px -14px rgba(15,118,110,.6);transition:.2s;position:relative;overflow:hidden}
+.flagship::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.08)}
+.flagship:hover{transform:translateY(-3px);box-shadow:0 18px 34px -14px rgba(15,118,110,.7)}
+.fl-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.flagship b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1}
+.fl-sub{display:block;font-size:16px;font-weight:600;margin-top:4px;opacity:.95}
+.fl-meta{display:block;font-size:13.5px;margin-top:10px;opacity:.85}
+.stat{transition:.2s}.stat:hover{transform:translateY(-3px);box-shadow:0 12px 24px -16px rgba(28,25,23,.35)}
+.skill,.proj,.ai,.edu{transition:.2s}
+.skill:hover,.proj:hover,.ai:hover,.edu:hover{transform:translateY(-3px);box-shadow:0 14px 26px -18px rgba(28,25,23,.4)}
+.proj.big{background:linear-gradient(180deg,#f2fbf9 0,var(--card) 40%)}
+.proj.big::before{content:"★ Flagship project";align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.job{border-left:5px solid var(--accent)}
+.sec-head{position:relative;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sec-head::after{content:"";position:absolute;left:0;bottom:-1px;width:64px;height:3px;background:var(--accent)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+.btn.primary{box-shadow:0 8px 18px -10px rgba(15,118,110,.8)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
 a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 
 @media(max-width:860px){
@@ -219,6 +236,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
@@ -238,7 +256,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌗</button>
     </div>
   </div>
 </header>
@@ -267,11 +284,19 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
         <a class="btn ghost" href="#projects">See my projects</a>
       </div>
     </div>
-    <div class="stats" aria-label="Key numbers">
+    <div class="hero-side">
+      <a class="flagship" href="#projects">
+        <span class="fl-badge">★ Flagship project</span>
+        <b>VoltusFreight</b>
+        <span class="fl-sub">Freight Forwarding &amp; Logistics ERP</span>
+        <span class="fl-meta">Onsite delivery · Dubai, UAE · Project Manager &amp; Implementation Lead</span>
+      </a>
+      <div class="stats" aria-label="Key numbers">
       <div class="stat"><b>4.5+</b><span>years in SaaS &amp; ERP implementation</span></div>
       <div class="stat"><b>Dubai</b><span>international onsite go-live (VoltusFreight)</span></div>
       <div class="stat"><b>4</b><span>product lines: Logistics ERP, Enterprise Platform, Digital Twin, GenAI</span></div>
       <div class="stat"><b>9</b><span>platform modules delivered: HRMS, CRM, OKR, Assets and more</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -293,7 +318,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
     <div class="about-grid">
       <div>
         <p>I'm a product and implementation professional with <strong>4.5+ years</strong> of experience taking enterprise SaaS products from requirements to go-live on a low-code / no-code platform.</p>
-        <p>I led the <strong>international onsite implementation of VoltusFreight</strong> (a Logistics ERP) in Dubai, UAE, and implemented the <strong>QMentisAI</strong> GenAI platform end to end.</p>
+        <p>I led the <strong>international onsite implementation of VoltusFreight</strong> (a Logistics ERP) in Dubai, UAE: the largest platform I've delivered, from requirement workshops and configuration to UAT, go-live and user training. I have also implemented the <strong>QMentisAI</strong> GenAI platform.</p>
         <p>I combine product thinking (backlog prioritisation, enhancement analysis, user-centric design) with delivery ownership (Agile/Scrum, UAT, go-live, stakeholder management). I also use <strong>Claude, V0 and MCP</strong> to speed up documentation, wireframes and sprint tracking.</p>
         <p>On the technical side I'm hands-on with <strong>MySQL, data model design, ER diagrams and DevOps basics</strong>, with a basic understanding of JavaScript and familiarity with AWS services, which helps me bridge business and engineering teams.</p>
         <p>I grew from <strong>Manual Tester to Business Analyst / Project Manager in under 4 years</strong>.</p>
@@ -529,13 +554,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
   });
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  // theme
-  var root=document.documentElement,tb=document.getElementById('themeBtn'),saved=null;
-  try{saved=localStorage.getItem('theme')}catch(e){}
-  var dark=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
-  function apply(){root.setAttribute('data-theme',dark?'dark':'light')}
-  apply();
-  tb.addEventListener('click',function(){dark=!dark;apply();try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}});
+
+
+  // scroll progress + reveal
+  var pr=document.getElementById('progress');
+  window.addEventListener('scroll',function(){var d=document.documentElement;pr.style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%'},{passive:true});
+  var rv=[].slice.call(document.querySelectorAll('.sec-head,.skill,.job,.proj,.ai,.edu,.life,.contact-box,.snap-grid'));
+  if('IntersectionObserver' in window){
+    rv.forEach(function(e){e.classList.add('reveal')});
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    rv.forEach(function(e){io.observe(e)});
+  }
 
   // delivery lifecycle
   var S=[
